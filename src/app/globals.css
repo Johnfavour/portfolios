@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #F5F6F8; --surface: #FFFFFF; --ink: #14171F; --muted: #5B6270; --line: #DCDFE6;
+  --accent: #2F3CFF; --accent-ink: #FFFFFF; --glow: rgba(47, 60, 255, 0.14);
+  box-sizing: border-box; color-scheme: light;
+  padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0D1017; --surface: #151925; --ink: #EEF0F6; --muted: #9AA1B2; --line: #262C3B;
+    --accent: #7C86FF; --accent-ink: #0D1017; --glow: rgba(124, 134, 255, 0.16); color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0D1017; --surface: #151925; --ink: #EEF0F6; --muted: #9AA1B2; --line: #262C3B;
+  --accent: #7C86FF; --accent-ink: #0D1017; --glow: rgba(124, 134, 255, 0.16); color-scheme: dark;
+}
+
+html { scroll-padding-top: calc(72px + env(safe-area-inset-top, 0px)); scroll-behavior: smooth; }
+*, *::before, *::after { box-sizing: inherit; }
+body {
+  @apply bg-bg font-body text-[17px] leading-relaxed text-ink antialiased;
+}
+body::before {
+  content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px);
+  background: var(--bg); z-index: 10;
+}
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+
+@layer components {
+  .wrap { @apply mx-auto max-w-[1180px] px-6; }
+  .section { @apply border-t border-line py-[clamp(56px,8vw,96px)]; }
+  .h2 { @apply mb-3 font-display text-[clamp(30px,4.6vw,46px)] font-bold leading-[1.05] tracking-tight; }
+  .sub { @apply mb-9 max-w-[60ch] text-muted; }
+  .btn { @apply inline-flex items-center gap-2 rounded-xl border border-line bg-surface px-[22px] py-[13px] font-body text-base font-semibold text-ink no-underline transition duration-150 hover:-translate-y-0.5 hover:border-accent; }
+  .btn-primary { @apply border-accent bg-accent text-accent-ink; }
+}
+
+.hero-glow::before {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: radial-gradient(420px circle at var(--mx, 70%) var(--my, 30%), var(--glow), transparent 70%);
+}
+.pulse-dot { animation: pulse 2s infinite; }
+@keyframes pulse {
+  0% { box-shadow: 0 0 0 0 rgba(31, 174, 107, 0.6); }
+  70% { box-shadow: 0 0 0 9px rgba(31, 174, 107, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(31, 174, 107, 0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}

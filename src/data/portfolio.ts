@@ -2,9 +2,9 @@
 
 export const profile = {
   name: "Favour",
-  statement: "I build products people can actually use.",
+  statement: "Solving real-world problems and building technology that moves ideas forward, one line of code at a time.",
   intro:
-    "Full-stack engineer, frontend-heavy. Three years shipping production web apps with React, Next.js and TypeScript. I take a problem, understand it, and build something reliable.",
+    "Frontend-focused Full-Stack Engineer with 3 years of experience building and shipping production web applications. Experienced in developing responsive, scalable frontend applications with React, Next.js, and TypeScript, alongside backend development using Node.js, Express, REST APIs, and PostgreSQL. I take problems from understanding requirements to building reliable solutions, with a strong focus on usability, performance, and maintainable code.",
   availability: "Open to remote roles",
   email: "hello@yourname.dev",
   github: "https://github.com/",

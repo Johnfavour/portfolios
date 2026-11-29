@@ -23,18 +23,18 @@ export default function Hero() {
   };
 
   return (
-    <div ref={root} onPointerMove={onMove} className="hero-glow relative overflow-hidden pb-[clamp(56px,9vw,100px)] pt-[clamp(64px,12vw,140px)]">
+    <div ref={root} onPointerMove={onMove} className="hero-glow relative overflow-hidden pb-[clamp(56px,9vw,50px)] pt-[clamp(28px,5vw,64px)]">
       <div className="wrap">
         <span className="hero-fade inline-flex items-center gap-2.5 rounded-full border border-line bg-surface px-3.5 py-1.5 text-[15px] text-muted">
-          <span className="pulse-dot size-2 rounded-full bg-[#1FAE6B]" />
+          <span className="pulse-dot size-2 rounded-full bg-[#1FAE6B]"/>
           {profile.availability}
         </span>
-        <h1 className="my-7 max-w-[15ch] font-display text-[clamp(42px,8.4vw,92px)] font-extrabold leading-none tracking-[-0.035em]">
+        <h1 className="my-7 max-w-[15ch] font-display text-[clamp(42px,5vw,92px)] font-extrabold leading-none tracking-[-0.035em]">
           {profile.statement.split(" ").map((w, i) => (
             <span key={i} className="word inline-block">{w}&nbsp;</span>
           ))}
         </h1>
-        <p className="hero-fade mb-8 max-w-[56ch] text-[19px] text-muted">{profile.intro}</p>
+        <p className="hero-fade mb-8 max-w-[56ch] text-[18px] text-muted">{profile.intro}</p>
         <div className="hero-fade flex flex-wrap gap-3">
           <a className="btn btn-primary" href="#work">See my work</a>
           <a className="btn" href={profile.cv} download>Download CV</a>

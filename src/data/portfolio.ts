@@ -7,9 +7,9 @@ export const profile = {
     "Frontend-focused Full-Stack Engineer with 3 years of experience building and shipping production web applications. Experienced in developing responsive, scalable frontend applications with React, Next.js, and TypeScript, alongside backend development using Node.js, Express, REST APIs, and PostgreSQL. I take problems from understanding requirements to building reliable solutions, with a strong focus on usability, performance, and maintainable code.",
   availability: "Open to remote roles",
   email: "hello@yourname.dev",
-  github: "https://github.com/",
-  linkedin: "https://linkedin.com/",
-  cv: "/cv.pdf", // put your CV in /public/cv.pdf
+  github: "https://github.com/Johnfavour",
+  linkedin: "https://www.linkedin.com/in/favour-chukwuemeka-794249240/",
+  cv: "/cv.pdf", 
 };
 
 export type Project = {
@@ -21,17 +21,17 @@ export type Project = {
   note: string;
   live?: string;
   repo?: string;
-  image?: string; // e.g. "/projects/resumify.png" (file in /public/projects)
+  image?: string; 
 };
 
 export const projects: Project[] = [
   {
     name: "Ride booking platform",
-    tagline: "Book and track rides in real time",
-    stack: ["Next.js", "TypeScript", "Tailwind CSS"],
-    problem: "Riders needed a fast, clear way to request a trip and see it progress without refreshing or guessing.",
-    built: "The booking flow, live trip status and responsive layouts for mobile and desktop.",
-    note: "Kept trip state predictable across steps so the interface always matched what the driver and rider could actually do next.",
+    tagline: "A rider app, driver app and admin console, built front to back",
+    stack: ["Next.js", "TypeScript", "Tailwind CSS", "React Hook Form", "Zod", "Zustand", "Leaflet", "Vitest", "Playwright",],
+    problem: "Booking a ride usually means guessing the price, the weather and what happens next. I wanted riders to see the fare, the forecast for their pickup time and a clear route before they commit, and to follow the trip afterwards.",
+    built: "A rider app, driver app and admin console. Riders book with fare, forecast and map, then follow a simulated trip. Drivers run trips and track earnings. Admins manage approvals, refunds and reports.",
+    note: "There is no backend by design, so I isolated all data behind one API layer that can be swapped for a real server later. Each account's data is kept separate, trip state is driven by explicit stages so the interface only offers what is valid next, and the business logic is covered by over 200 unit tests.",
   },
   {
     name: "Resumify",

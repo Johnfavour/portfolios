@@ -34,11 +34,11 @@ export const projects: Project[] = [
   },
   {
     name: "Resumify",
-    tagline: "AI resume builder",
-    stack: ["React", "TypeScript", "AI integration"],
-    problem: "Writing a strong resume from a blank page is slow and stressful.",
-    built: "An editor with live preview and AI suggestions that improve wording without taking control away from the user.",
-    note: "Handled slow and failed AI responses gracefully, so the editor stays usable and no work is lost.",
+    tagline: "AI-Powered Resume & Career Toolkit",
+    stack: ["React.js", "Tailwind CSS"," Clerk", "Strapi", "Google GenAI" ],
+    problem: "Creating a professional, ATS-friendly resume from scratch can be time-consuming and challenging, especially when users struggle to structure their experience and communicate their skills effectively.",
+    built: "An AI-powered resume platform featuring an interactive resume builder with live preview, customizable templates, AI-generated content suggestions, cover letter generation, and resume analysis to help users create and improve job-ready application documents.",
+    note: "Implemented persistent resume storage, real-time editing and preview, and resilient AI response handling to ensure users can continue editing without losing their work, even when AI requests are slow or unsuccessful.",
     image: "/images/resumify.png",
   },
   // {

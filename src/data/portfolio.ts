@@ -1,5 +1,3 @@
-// All of your content lives here. Replace every [bracketed] placeholder.
-
 export const profile = {
   name: "Favour",
   statement: "Solving real-world problems and building technology that moves ideas forward, one line of code at a time.",
@@ -27,11 +25,12 @@ export type Project = {
 export const projects: Project[] = [
   {
     name: "Ride booking platform",
-    tagline: "A rider app, driver app and admin console, built front to back",
-    stack: ["Next.js", "TypeScript", "Tailwind CSS", "React Hook Form", "Zod", "Zustand", "Leaflet", "Vitest", "Playwright",],
+    tagline: "A complete ride-booking platform connecting riders, drivers, and administrators",
+    stack: ["Next.js", "TypeScript", "Tailwind CSS", "React Hook Form", "Zod", "Zustand",  "Leaflet", "Vitest", "Playwright",],
     problem: "Booking a ride usually means guessing the price, the weather and what happens next. I wanted riders to see the fare, the forecast for their pickup time and a clear route before they commit, and to follow the trip afterwards.",
     built: "A rider app, driver app and admin console. Riders book with fare, forecast and map, then follow a simulated trip. Drivers run trips and track earnings. Admins manage approvals, refunds and reports.",
-    note: "There is no backend by design, so I isolated all data behind one API layer that can be swapped for a real server later. Each account's data is kept separate, trip state is driven by explicit stages so the interface only offers what is valid next, and the business logic is covered by over 200 unit tests.",
+    note: "No backend by design. All data is managed through a swappable API layer, with isolated account data, stage-based trip management, and 200+ unit tests covering business logic.",
+    image: "/images/ride-booking.png",
   },
   {
     name: "Resumify",
@@ -40,15 +39,17 @@ export const projects: Project[] = [
     problem: "Writing a strong resume from a blank page is slow and stressful.",
     built: "An editor with live preview and AI suggestions that improve wording without taking control away from the user.",
     note: "Handled slow and failed AI responses gracefully, so the editor stays usable and no work is lost.",
+    image: "/images/resumify.png",
   },
-  {
-    name: "Seller dashboard with KYC",
-    tagline: "E-commerce, verified sellers",
-    stack: ["React", "Redux", "REST APIs"],
-    problem: "Sellers had to complete identity verification before they could use selling features.",
-    built: "The dashboard, document upload flow and verification status screens.",
-    note: "Used Redux to hold verification state and gate features by status, with clear feedback whenever access was restricted.",
-  },
+  // {
+  //   name: "Seller dashboard with KYC",
+  //   tagline: "E-commerce, verified sellers",
+  //   stack: ["React", "Redux", "REST APIs"],
+  //   problem: "Sellers had to complete identity verification before they could use selling features.",
+  //   built: "The dashboard, document upload flow and verification status screens.",
+  //   note: "Used Redux to hold verification state and gate features by status, with clear feedback whenever access was restricted.",
+  //   image: "/images/seller-dashboard.png",
+  // },
   {
     name: "Waste management platform",
     tagline: "Collections and pickups",
@@ -56,6 +57,7 @@ export const projects: Project[] = [
     problem: "[Describe the problem this platform solves and who uses it.]",
     built: "[Describe your specific contribution.]",
     note: "[Describe one interesting technical challenge and how you handled it.]",
+    image: "/images/waste-management.png",
   },
 ];
 
@@ -79,6 +81,6 @@ export const stack = [
   { group: "Styling", items: "Tailwind CSS, Material UI" },
   { group: "State", items: "Redux, Zustand" },
   { group: "Backend", items: "Node.js, Express, REST APIs" },
-  { group: "Database", items: "PostgreSQL" },
+  { group: "Database", items: "PostgreSQL",},
   { group: "Workflow", items: "Git, GitHub, Vercel, Sentry" },
 ];

@@ -1,4 +1,4 @@
-# Favour | Software Engineer Portfolio
+# My Portfolio
 
 A personal developer portfolio showcasing my experience, technical skills, and projects as a Software Engineer with 3+ years of experience building responsive, scalable, and production-ready web applications.
 

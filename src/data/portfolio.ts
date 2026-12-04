@@ -1,13 +1,16 @@
 export const profile = {
   name: "Favour",
-  statement: "Solving real-world problems and building technology that moves ideas forward, one line of code at a time.",
+  statement:
+    "Turning ideas into impactful solutions.",
+
   intro:
-    "Frontend-focused Full-Stack Engineer with 3 years of experience building and shipping production web applications. Experienced in developing responsive, scalable frontend applications with React, Next.js, and TypeScript, alongside backend development using Node.js, Express, REST APIs, and PostgreSQL. I take problems from understanding requirements to building reliable solutions, with a strong focus on usability, performance, and maintainable code.",
+    "Hi, I'm Favour, a Software Engineer with 3+ years of experience building and shipping production-ready web applications. I specialize in frontend development with React, Next.js, and TypeScript, with experience building backend services using Node.js, Express, REST APIs, and PostgreSQL. I enjoy turning complex requirements into responsive, user-friendly applications, with a strong focus on performance, accessibility, clean architecture, and maintainable code.",
+
   availability: "Open to remote roles",
   email: "hello@yourname.dev",
   github: "https://github.com/Johnfavour",
   linkedin: "https://www.linkedin.com/in/favour-chukwuemeka-794249240/",
-  cv: "/cv.pdf", 
+  cv: "/cv.pdf",
 };
 
 export type Project = {
@@ -35,10 +38,10 @@ export const projects: Project[] = [
   {
     name: "Resumify",
     tagline: "AI-Powered Resume & Career Toolkit",
-    stack: ["React.js", "Tailwind CSS"," Clerk", "Strapi", "Google GenAI" ],
-    problem: "Creating a professional, ATS-friendly resume from scratch can be time-consuming and challenging, especially when users struggle to structure their experience and communicate their skills effectively.",
-    built: "An AI-powered resume platform featuring an interactive resume builder with live preview, customizable templates, AI-generated content suggestions, cover letter generation, and resume analysis to help users create and improve job-ready application documents.",
-    note: "Implemented persistent resume storage, real-time editing and preview, and resilient AI response handling to ensure users can continue editing without losing their work, even when AI requests are slow or unsuccessful.",
+    stack: ["React.js", "Tailwind CSS", "Clerk", "Strapi", "Google GenAI"],
+    problem: "Creating professional, ATS-friendly resumes can be time-consuming and challenging.",
+    built: "An AI-powered resume platform with live previews, customizable templates, and AI-generated content suggestions.",
+    note: "Implemented persistent storage, real-time editing, and resilient AI handling to prevent data loss.",
     image: "/images/resumify.png",
   },
   // {
@@ -51,36 +54,66 @@ export const projects: Project[] = [
   //   image: "/images/seller-dashboard.png",
   // },
   {
-    name: "Waste management platform",
-    tagline: "Collections and pickups",
-    stack: ["React", "Node.js", "PostgreSQL"],
-    problem: "[Describe the problem this platform solves and who uses it.]",
-    built: "[Describe your specific contribution.]",
-    note: "[Describe one interesting technical challenge and how you handled it.]",
+    name: "Waste Management Platform",
+    tagline: "Smart Waste Collection and Pickups",
+    stack: ["React", "CSS", "Express.js", "Node.js", "MongoDB"],
+    problem: "Provides an organized way for users to register waste bins, submit locations, and manage waste collection requests.",
+    built: "Developed the frontend and backend functionality for waste bin registration, location tracking, and waste data management.",
+    note: "Handled user data submission and storage by connecting the React frontend to backend APIs and MongoDB.",
     image: "/images/waste-management.png",
   },
 ];
 
 export const experience = [
   {
-    role: "Software Engineer", company: "[Company name]", period: "[Start] – Present",
-    summary: "Built and maintained frontend features for a production EDI platform, turning design specs into responsive interfaces and integrating REST APIs.",
+    role: "Frontend / Full-Stack Engineer",
+    company: "Freelance",
+    period: "Oct 2025 – Present",
+    summary:
+      "Deliver client web projects from planning to deployment, building responsive applications with Next.js, React, TypeScript, Redux, and Zustand, integrating REST APIs, and developing backend services with Node.js, Express, and PostgreSQL.",
   },
   {
-    role: "Frontend Developer", company: "[Company name]", period: "[Start] – [End]",
-    summary: "[One sentence on what you owned, the problem you solved and the stack you used.]",
+    role: "Frontend Engineer",
+    company: "THE OH-RES",
+    period: "Dec 2025 – Mar 2026",
+    summary:
+      "Contributed to an Electronic Data Interchange (EDI) platform by building reusable Next.js interfaces, integrating REST APIs, developing analytical user and admin dashboards, and improving responsive experiences across devices.",
   },
   {
-    role: "[Role]", company: "[Company name]", period: "[Start] – [End]",
-    summary: "[One sentence on what you owned, the problem you solved and the stack you used.]",
+    role: "Frontend Engineer",
+    company: "Ezrillee Solutions Limited",
+    period: "Apr 2025 – Dec 2025",
+    summary:
+      "Led 3 junior developers in building an IT services platform with user and admin dashboards, introduced reusable component patterns and structured Git workflows, and optimized frontend performance to reduce page load times by 20–25%.",
+  },
+  {
+    role: "Frontend Developer",
+    company: "Trustscrin Ltd",
+    period: "Jan 2025 – Apr 2025",
+    summary:
+      "Contributed to a CV Builder application by developing responsive React interfaces, refactoring legacy files exceeding 3,000 lines into maintainable modules, and improving performance through component optimization and lazy loading.",
+  },
+  {
+    role: "Full-Stack Developer Intern",
+    company: "GomyCode",
+    period: "Jun 2023 – Nov 2023",
+    summary:
+      "Built full-stack web applications using React, Node.js, Express, and MongoDB, gaining practical experience in REST API integration, authentication, deployment, debugging, and testing.",
+  },
+  {
+    role: "Software Engineer Intern",
+    company: "ALX Africa",
+    period: "Sep 2022 – Nov 2023",
+    summary:
+      "Completed an intensive software engineering program, building projects including Chaton App and an Airbnb clone while developing skills in frontend engineering, backend systems, Python, Node.js, Linux, and collaborative Git workflows.",
   },
 ];
 
 export const stack = [
   { group: "Frontend", items: "React, Next.js, TypeScript" },
   { group: "Styling", items: "Tailwind CSS, Material UI" },
-  { group: "State", items: "Redux, Zustand" },
+  { group: "State", items: "Redux, Zustand, " },
   { group: "Backend", items: "Node.js, Express, REST APIs" },
-  { group: "Database", items: "PostgreSQL",},
+  { group: "Database", items: "PostgreSQL, MongoDB" },
   { group: "Workflow", items: "Git, GitHub, Vercel, Sentry" },
 ];

@@ -59,13 +59,6 @@ The portfolio content is managed centrally to make updates easier.
 3. Add project screenshots to `public/projects/` and reference them using paths such as `image: "/projects/project-name.png"`.
 4. Add `live` and `repo` URLs to individual projects to display their live demo and source code links.
 
-## Responsive Layout
-
-The portfolio is designed to provide a consistent experience across different screen sizes.
-
-- **Small screens:** Projects stack vertically, with screenshots displayed above their descriptions.
-- **Medium screens (720px+):** Projects use a two-column layout with alternating content and image positions.
-- **Large screens (1100px+):** Case studies scroll on the left while project screenshots remain pinned on the right.
 
 ## Error Monitoring with Sentry
 

@@ -64,27 +64,6 @@ The portfolio content is managed centrally to make updates easier.
 
 The portfolio uses Sentry for application error monitoring.
 
-### Configuration
-
-1. Create a project at [Sentry](https://sentry.io/).
-2. Copy your project's DSN.
-3. Copy `.env.example` to `.env.local`.
-4. Add your Sentry DSN:
-
-```env
-NEXT_PUBLIC_SENTRY_DSN=your_sentry_dsn
-```
-
-For source map uploads during deployment, configure the following environment variables in your hosting provider:
-
-```env
-SENTRY_ORG=your_sentry_org
-SENTRY_PROJECT=your_sentry_project
-SENTRY_AUTH_TOKEN=your_sentry_auth_token
-```
-
-Sentry monitoring is disabled when no DSN is configured.
-
 To test error monitoring, trigger an error in a component and check your Sentry dashboard.
 
 ## Deployment

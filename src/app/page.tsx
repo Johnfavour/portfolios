@@ -15,7 +15,9 @@ export default function Home() {
         <section id="work" className="section">
           <div className="wrap">
             <h2 className="h2">Selected work</h2>
-            <p className="sub">Four products I built. Filter by technology to focus on the projects that use it.</p>
+            <p className="sub">Products I built. 
+              {/* Filter by technology to focus on the projects that use it. */}
+              </p>
             <Projects />
           </div>
         </section>

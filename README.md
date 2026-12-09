@@ -70,12 +70,6 @@ To test error monitoring, trigger an error in a component and check your Sentry 
 
 The portfolio is configured for deployment on Vercel.
 
-1. Push your project to GitHub.
-2. Import the repository into [Vercel](https://vercel.com/).
-3. Configure the required environment variables.
-4. Deploy your application.
-
-
 
 ## License
 

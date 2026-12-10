@@ -50,15 +50,6 @@ npm run dev
 
 Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-## Customization
-
-The portfolio content is managed centrally to make updates easier.
-
-1. Edit `src/data/portfolio.ts` to update your profile, experience, skills, and projects.
-2. Add your resume to `public/cv.pdf`.
-3. Add project screenshots to `public/projects/` and reference them using paths such as `image: "/projects/project-name.png"`.
-4. Add `live` and `repo` URLs to individual projects to display their live demo and source code links.
-
 
 ## Error Monitoring with Sentry
 

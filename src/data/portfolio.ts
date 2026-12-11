@@ -66,14 +66,14 @@ export const projects: Project[] = [
 
 export const experience = [
   {
-    role: "Frontend / Full-Stack Engineer",
+    role: "Full-Stack Engineer",
     company: "Freelance",
     period: "Oct 2025 – Present",
     summary:
       "Deliver client web projects from planning to deployment, building responsive applications with Next.js, React, TypeScript, Redux, and Zustand, integrating REST APIs, and developing backend services with Node.js, Express, and PostgreSQL.",
   },
   {
-    role: "Frontend Engineer",
+    role: "Software Engineer",
     company: "THE OH-RES",
     period: "Dec 2025 – Mar 2026",
     summary:
